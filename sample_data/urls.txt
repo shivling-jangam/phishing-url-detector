@@ -1,0 +1,11 @@
+# Synthetic examples for testing. Lines starting with # are ignored.
+http://paypal.com.account-verify.example.top/login
+http://192.0.2.15/secure/login.php
+https://xn--pple-43d.example/
+http://secure-micros0ft.com/verify
+http://user@evil.example.zip/
+https://bit.ly/3abcde
+https://www.google.com/search?q=cats
+https://github.com/anthropics
+https://login.microsoft.com/
+https://accounts.google.com/signin/verify
