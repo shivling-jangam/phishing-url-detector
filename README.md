@@ -68,9 +68,6 @@ Output URLs are defanged (`hxxp://example[.]com`) so they are not clickable.
 ## Future improvements
 Public Suffix List parsing, optional threat-feed lookups, email header and body analysis, a labelled test set to measure precision and recall.
 
-## Deploy the dashboard (optional)
-Push to GitHub and create a Streamlit Community Cloud app with main file `dashboard/app.py`.
-
 ## 🚀 Live Dashboard
 
 [Open Phishing URL Detector Dashboard](https://phishing-url-detector-bzc6nfy5f8vsiquapimvac.streamlit.app/)
