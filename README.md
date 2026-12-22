@@ -1,5 +1,7 @@
 # Phishing URL Detector
 
+[![Phishing Detector CI](https://github.com/shivling-jangam/phishing-url-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/shivling-jangam/phishing-url-detector/actions/workflows/ci.yml)
+
 A defensive SOC portfolio project. It scores URLs for traits common in phishing, stores
 results in SQLite, and shows them in a Streamlit dashboard. It is rule-based and deterministic.
 **URLs are analysed as text only: the tool never visits them and makes no DNS or network calls.**
