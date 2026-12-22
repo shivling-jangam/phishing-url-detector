@@ -73,8 +73,10 @@ Push to GitHub and create a Streamlit Community Cloud app with main file `dashbo
 
 ## 🚀 Live Dashboard
 
-[Open Phishing URL Detector Dashboard](https://phishing-url-detector-bzc6nfy5f8vsiquapimvac.streamlit.app)
+[Open Phishing URL Detector Dashboard](https://phishing-url-detector-bzc6nfy5f8vsiquapimvac.streamlit.app/)
 
 ### Dashboard Preview
 
-![Phishing URL Detector Dashboard](screenshots/dashboard.png)
+![Dashboard overview](screenshots/dashboard-overview.png)
+
+![Dashboard analysis results](screenshots/dashboard-results.png)
