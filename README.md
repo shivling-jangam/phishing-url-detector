@@ -79,3 +79,12 @@ Public Suffix List parsing, optional threat-feed lookups, email header and body 
 ![Dashboard overview](screenshots/dashboard-overview.png)
 
 ![Dashboard analysis results](screenshots/dashboard-results.png)
+
+
+## Author
+
+**Shivling Jangam**  
+B.Tech AI & ML Student | Aspiring SOC Analyst
+
+- GitHub: [shivling-jangam](https://github.com/shivling-jangam)
+- LinkedIn: [Shivling Jangam](https://www.linkedin.com/in/shivling-jangam-55a37a415/)
